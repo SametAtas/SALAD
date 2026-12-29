@@ -1,3 +1,7 @@
+This fork is a course project that extends SALAD. The original method and code are by Matic Fučka, Vitjan Zavrtanik, and Danijel Skočaj: [upstream repository](https://github.com/MaticFuc/SALAD), [paper](https://arxiv.org/abs/2509.02101). The project was done with a classmate. Changes from the original code are listed in [README_IMPROVEMENTS.md](README_IMPROVEMENTS.md). The reported results cover one MVTec LOCO category, `breakfast_box`.
+
+---
+
 <div align="center">
 <h1 align="center">[ICCV 2025] SALAD</h1>
 <h3>Semantics-Aware Logical Anomaly Detection</h3>
